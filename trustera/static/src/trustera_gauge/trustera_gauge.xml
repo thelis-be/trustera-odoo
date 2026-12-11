@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <!-- Owl 3 (Odoo 20): the component is reached through "this." in the templates. -->
+    <t t-name="trustera.TrusteraGauge">
+        <div t-attf-class="o_trustera_gauge o_trustera_tone_{{ this.tone }}">
+            <div class="o_trustera_gauge_head">
+                <span class="o_trustera_gauge_value">
+                    <t t-if="this.assessed"><t t-out="this.score"/><small>/100</small></t>
+                    <t t-else="">/</t>
+                </span>
+                <span t-if="this.assessed" class="o_trustera_gauge_pill" t-out="this.categoryLabel"/>
+                <span t-elif="this.checked and this.data.trustera_state" class="o_trustera_gauge_state" t-out="this.stateLabel"/>
+                <span t-elif="!this.checked" class="o_trustera_gauge_state">Not checked with Trustera yet</span>
+                <span class="o_trustera_gauge_actions">
+                    <a t-if="this.data.trustera_url" t-att-href="this.data.trustera_url" target="_blank" rel="noopener"
+                       class="o_trustera_gauge_link" title="See the company on Trustera">
+                        See the profile<i class="fa fa-external-link ms-1"/>
+                    </a>
+                    <button type="button" class="btn btn-link btn-sm p-0 o_trustera_gauge_check"
+                            t-att-disabled="this.state.checking" t-on-click="this.check" title="Check with Trustera">
+                        <i t-attf-class="fa fa-refresh {{ this.state.checking ? 'fa-spin' : '' }}"/>
+                    </button>
+                </span>
+            </div>
+            <div t-attf-class="o_trustera_gauge_track {{ this.assessed ? '' : 'o_trustera_gauge_unknown' }}">
+                <div class="o_trustera_gauge_bar"/>
+                <span t-if="this.assessed" class="o_trustera_gauge_marker" t-attf-style="left: {{ this.position }}%;">
+                    <span class="o_trustera_gauge_dot"/>
+                </span>
+            </div>
+            <div class="o_trustera_gauge_ends">
+                <span>Reliable</span>
+                <span>Unreliable</span>
+            </div>
+            <div t-if="this.statusAlert" class="o_trustera_gauge_sanctions" role="alert">
+                <i class="fa fa-exclamation-triangle me-1"/>
+                <strong>Legal status</strong>: <t t-out="this.statusAlert"/>
+            </div>
+            <div t-if="this.sanctionCount" class="o_trustera_gauge_sanctions" role="alert">
+                <i class="fa fa-ban me-1"/>
+                <strong>Under sanctions</strong>
+                <span t-if="this.data.trustera_sanction_summary">: <t t-out="this.data.trustera_sanction_summary"/></span>
+            </div>
+        </div>
+    </t>
+</templates>

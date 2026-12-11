@@ -1,0 +1,149 @@
+<!--
+    Page of the module on the Odoo Apps Store and in the Apps menu of Odoo.
+    Store rules: in English, Bootstrap classes and inline style only, no JavaScript, no external link
+    (only resources of this folder, YouTube and mailto: links).
+-->
+<section class="container" style="max-width: 1080px; padding: 32px 16px;">
+    <div class="row align-items-center" style="margin-bottom: 40px;">
+        <div class="col-md-8">
+            <h1 style="color: #13233f; font-weight: 700; margin-bottom: 12px;">Trustera</h1>
+            <p style="font-size: 1.35rem; color: #13233f; margin-bottom: 16px;">
+                Know who you do business with, before you send the invoice.
+            </p>
+            <p style="font-size: 1.05rem; color: #4b5563;">
+                Trustera rates the reliability of Belgian and French companies from official data (company registers,
+                annual accounts, official gazettes) and screens them against the international sanctions lists.
+                This module brings that score into Odoo: on every customer and supplier, and on every draft invoice.
+            </p>
+        </div>
+        <div class="col-md-4 text-center">
+            <img src="icon.png" alt="Trustera" style="width: 140px; height: 140px; border-radius: 24px;"/>
+        </div>
+    </div>
+
+    <div class="row" style="margin-bottom: 40px;">
+        <div class="col-md-4" style="margin-bottom: 16px;">
+            <div style="border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; height: 100%;">
+                <h4 style="color: #059669; font-weight: 700;">Automatic</h4>
+                <p style="color: #4b5563; margin-bottom: 0;">
+                    A company is checked as soon as it is created, and again when its VAT number changes. No button
+                    to click, no list to export.
+                </p>
+            </div>
+        </div>
+        <div class="col-md-4" style="margin-bottom: 16px;">
+            <div style="border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; height: 100%;">
+                <h4 style="color: #ca8a04; font-weight: 700;">Visible</h4>
+                <p style="color: #4b5563; margin-bottom: 0;">
+                    The score and its reliability gauge sit in the header of the contact form, and in a coloured banner on
+                    every draft customer invoice.
+                </p>
+            </div>
+        </div>
+        <div class="col-md-4" style="margin-bottom: 16px;">
+            <div style="border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; height: 100%;">
+                <h4 style="color: #dc2626; font-weight: 700;">Safe</h4>
+                <p style="color: #4b5563; margin-bottom: 0;">
+                    A company under sanctions is flagged in red, and confirming an invoice to an unreliable customer asks
+                    for a confirmation first.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <h2 style="color: #13233f; font-weight: 700; margin-bottom: 16px;">The score on every contact</h2>
+    <p style="color: #4b5563; font-size: 1.05rem;">
+        The Trustera score (0 to 100), its reliability category and the reliability gauge appear in the header of the customer and
+        supplier forms, with a link to the full company profile on Trustera and a button to check it again.
+        When the data is too thin to state a category, the score is still shown, as "Limited data" or
+        "Insufficient data".
+    </p>
+    <div class="text-center" style="margin: 24px 0 40px;">
+        <img src="main_screenshot.png" alt="Score and reliability gauge on the contact form" class="img-fluid"
+             style="border: 1px solid #e5e7eb; border-radius: 8px; box-shadow: 0 8px 24px rgba(19, 35, 63, 0.12);"/>
+    </div>
+
+    <h2 style="color: #13233f; font-weight: 700; margin-bottom: 16px;">Sanctions, in plain sight</h2>
+    <p style="color: #4b5563; font-size: 1.05rem;">
+        Trustera screens companies against the sanctions lists of the United Nations, the European Union, the US
+        Treasury (OFAC) and the United Kingdom. A confirmed match shows a red banner on the contact, lists the
+        sanctions (authority, listed name, programme, date and source) in the Trustera tab and is noted in the chatter.
+    </p>
+    <div class="text-center" style="margin: 24px 0 40px;">
+        <img src="screenshot_sanctions.png" alt="A company under sanctions" class="img-fluid"
+             style="border: 1px solid #e5e7eb; border-radius: 8px; box-shadow: 0 8px 24px rgba(19, 35, 63, 0.12);"/>
+    </div>
+
+    <h2 style="color: #13233f; font-weight: 700; margin-bottom: 16px;">Before you invoice</h2>
+    <p style="color: #4b5563; font-size: 1.05rem;">
+        Every draft customer invoice shows the score of the customer in a banner coloured by the reliability, from green to
+        red, and a second red alert when the customer is under sanctions. The score is refreshed while the invoice is
+        being written when it is older than the validity you set.
+    </p>
+    <div class="text-center" style="margin: 24px 0 24px;">
+        <img src="screenshot_invoice.png" alt="Trustera banners on a draft invoice" class="img-fluid"
+             style="border: 1px solid #e5e7eb; border-radius: 8px; box-shadow: 0 8px 24px rgba(19, 35, 63, 0.12);"/>
+    </div>
+    <p style="color: #4b5563; font-size: 1.05rem;">
+        Confirming an invoice to a customer at or below the reliability you choose, or under sanctions, asks for a
+        confirmation. If the user confirms anyway, a note is left on the invoice. The module warns, it never blocks:
+        invoices posted by other flows (sales, imports, API) are left untouched.
+    </p>
+    <div class="text-center" style="margin: 24px 0 40px;">
+        <img src="screenshot_confirmation.png" alt="Confirmation before invoicing an unreliable customer" class="img-fluid"
+             style="border: 1px solid #e5e7eb; border-radius: 8px; box-shadow: 0 8px 24px rgba(19, 35, 63, 0.12);"/>
+    </div>
+
+    <h2 style="color: #13233f; font-weight: 700; margin-bottom: 16px;">Always up to date</h2>
+    <ul style="color: #4b5563; font-size: 1.05rem;">
+        <li>Every hour, the customers with an open invoice whose check is out of date are refreshed.</li>
+        <li>The history of the score of each company is kept, as a curve and a list.</li>
+        <li>A change of reliability category is noted in the chatter of the contact.</li>
+        <li>Contacts of a company share the score of their company.</li>
+    </ul>
+    <div class="text-center" style="margin: 24px 0 40px;">
+        <img src="screenshot_history.png" alt="History of the Trustera score" class="img-fluid"
+             style="border: 1px solid #e5e7eb; border-radius: 8px; box-shadow: 0 8px 24px rgba(19, 35, 63, 0.12);"/>
+    </div>
+
+    <h2 style="color: #13233f; font-weight: 700; margin-bottom: 16px;">Set up in two minutes</h2>
+    <ol style="color: #4b5563; font-size: 1.05rem;">
+        <li>Install the module.</li>
+        <li>On Trustera, an administrator of your organization creates an API key in Organization &gt; API keys.</li>
+        <li>In Odoo, go to Invoicing / Accounting &gt; Configuration &gt; Settings &gt; Trustera, paste the key and
+            click "Test the connection".</li>
+        <li>Choose from which reliability level a confirmation is asked before invoicing, and how long a score stays valid.</li>
+    </ol>
+    <div class="text-center" style="margin: 24px 0 40px;">
+        <img src="screenshot_settings.png" alt="Trustera settings" class="img-fluid"
+             style="border: 1px solid #e5e7eb; border-radius: 8px; box-shadow: 0 8px 24px rgba(19, 35, 63, 0.12);"/>
+    </div>
+
+    <h2 style="color: #13233f; font-weight: 700; margin-bottom: 16px;">Good to know</h2>
+    <div class="row">
+        <div class="col-md-6" style="margin-bottom: 16px;">
+            <div style="background: #f8fafc; border-radius: 12px; padding: 20px; height: 100%;">
+                <h5 style="color: #13233f; font-weight: 700;">Requirements</h5>
+                <ul style="color: #4b5563; margin-bottom: 0;">
+                    <li>A Trustera subscription and an API key of your organization.</li>
+                    <li>Companies registered in Belgium or France, identified by their VAT or company number.</li>
+                    <li>Odoo 20 (Community or Enterprise), on Odoo.sh or on premise, with the Invoicing app.</li>
+                </ul>
+            </div>
+        </div>
+        <div class="col-md-6" style="margin-bottom: 16px;">
+            <div style="background: #f8fafc; border-radius: 12px; padding: 20px; height: 100%;">
+                <h5 style="color: #13233f; font-weight: 700;">Your data</h5>
+                <ul style="color: #4b5563; margin-bottom: 0;">
+                    <li>Only the country and the VAT or company number of your contacts are sent to Trustera.</li>
+                    <li>No invoice, amount or personal data leaves your Odoo.</li>
+                    <li>If Trustera cannot be reached, the error is shown and nothing is blocked.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <p class="text-center" style="color: #6b7280; margin-top: 32px;">
+        Available in English, French and Dutch.
+    </p>
+</section>

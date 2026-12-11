@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_partner_form_trustera" model="ir.ui.view">
+        <field name="name">res.partner.form.trustera</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <div name="button_box" position="inside">
+                <button class="oe_stat_button" type="object" name="action_trustera_history" icon="fa-shield"
+                        invisible="parent_id or not trustera_last_check">
+                    <div class="o_field_widget o_stat_info">
+                        <span class="o_stat_value"><field name="trustera_score_display" readonly="1"/></span>
+                        <span class="o_stat_text">Trustera</span>
+                    </div>
+                </button>
+            </div>
+            <!-- Gauge in the header of the form, under the tags. -->
+            <xpath expr="//sheet//field[@name='category_id'][not(ancestor::field)]" position="after">
+                <field name="trustera_category" invisible="1"/>
+                <field name="trustera_scored" invisible="1"/>
+                <field name="trustera_reliability_label" invisible="1"/>
+                <field name="trustera_state" invisible="1"/>
+                <field name="trustera_last_check" invisible="1"/>
+                <field name="trustera_url" invisible="1"/>
+                <field name="trustera_sanction_count" invisible="1"/>
+                <field name="trustera_sanction_summary" invisible="1"/>
+                <field name="trustera_company_status" invisible="1"/>
+                <field name="trustera_status_alert" invisible="1"/>
+                <!-- readonly="0": the widget writes nothing, and a readonly field gets a muted label in Odoo 20. -->
+                <field name="trustera_score" string="Trustera" widget="trustera_gauge" readonly="0"
+                       invisible="parent_id or (not trustera_last_check and not vat)"/>
+            </xpath>
+
+            <xpath expr="//sheet" position="before">
+                <div class="alert alert-danger mb-0 text-center" role="alert"
+                     invisible="parent_id or not trustera_sanction_count">
+                    <strong><i class="fa fa-ban me-1"/>Trustera: this company is under sanctions</strong>
+                    <field name="trustera_sanction_summary" class="d-inline mx-1" readonly="1"/>
+                    <div class="small">Check the Trustera tab before doing business with it.</div>
+                </div>
+            </xpath>
+
+            <notebook position="inside">
+                <page string="Trustera" name="trustera" invisible="parent_id">
+                    <div class="d-flex flex-wrap align-items-center gap-3 mb-3">
+                        <button name="action_trustera_check" type="object" string="Check with Trustera"
+                                class="btn-primary" icon="fa-refresh"/>
+                        <field name="trustera_url" widget="url" text="See the full profile on Trustera"
+                               invisible="not trustera_url" readonly="1"/>
+                    </div>
+                    <div class="alert alert-warning" role="alert"
+                         invisible="not trustera_state or trustera_state == 'ok'">
+                        <field name="trustera_state" readonly="1"/>
+                    </div>
+                    <div class="text-muted mb-3" invisible="trustera_last_check">
+                        This company has not been checked with Trustera yet: add its VAT number, then click "Check with Trustera".
+                    </div>
+
+                    <group invisible="not trustera_computed_at">
+                        <group string="Reliability" name="trustera_reliability" invisible="trustera_state != 'ok'">
+                            <field name="trustera_score_display" string="Reliability score"/>
+                            <field name="trustera_category" string="Reliability" widget="badge"
+                                   invisible="trustera_category == 'Unknown' and trustera_scored"
+                                   decoration-success="trustera_category == 'Low'"
+                                   decoration-info="trustera_category == 'Moderate'"
+                                   decoration-warning="trustera_category == 'High'"
+                                   decoration-danger="trustera_category in ('VeryHigh', 'Critical')"/>
+                            <field name="trustera_reliability_label" string="Reliability"
+                                   invisible="trustera_category != 'Unknown' or not trustera_scored"/>
+                            <field name="trustera_category_status" string="Category"
+                                   invisible="not trustera_scored or not trustera_category_status or trustera_category == 'Unknown'"/>
+                            <field name="trustera_confidence_level" invisible="not trustera_confidence_level"/>
+                        </group>
+                        <group string="Company on Trustera" name="trustera_company">
+                            <field name="trustera_company_name"/>
+                            <field name="trustera_company_status" widget="badge"
+                                   invisible="not trustera_company_status"
+                                   decoration-success="trustera_company_status == 'Active'"
+                                   decoration-warning="trustera_company_status == 'JudicialReorganisation'"
+                                   decoration-danger="trustera_company_status in ('InLiquidation', 'Bankrupt', 'Dissolved', 'Inactive')"/>
+                            <field name="trustera_computed_at"/>
+                            <field name="trustera_last_check"/>
+                        </group>
+                    </group>
+
+                    <!-- Pro plan only: the API gives no detail otherwise. -->
+                    <div invisible="trustera_state != 'ok' or not trustera_detail_ids">
+                        <field name="trustera_detail_ids" invisible="1"/>
+                        <separator string="Score detail"/>
+                        <div class="text-muted mb-2">Computed on the latest published annual accounts. Each measure is scored from 0 to 100, on the same scale as the score.</div>
+                        <group>
+                            <group string="Financial strength" name="trustera_detail_financial">
+                                <field name="trustera_detail_financial_ids" nolabel="1" colspan="2" readonly="1">
+                                    <list create="0" delete="0" edit="0">
+                                        <field name="code"/>
+                                        <field name="score_display" string="Score"/>
+                                        <field name="category" widget="badge"
+                                           decoration-success="category == 'Low'"
+                                           decoration-info="category == 'Moderate'"
+                                           decoration-warning="category == 'High'"
+                                           decoration-danger="category in ('VeryHigh', 'Critical')"/>
+                                    </list>
+                                </field>
+                            </group>
+                            <group string="Momentum" name="trustera_detail_momentum">
+                                <field name="trustera_detail_momentum_ids" nolabel="1" colspan="2" readonly="1">
+                                    <list create="0" delete="0" edit="0">
+                                        <field name="code"/>
+                                        <field name="score_display" string="Score"/>
+                                        <field name="category" widget="badge"
+                                           decoration-success="category == 'Low'"
+                                           decoration-info="category == 'Moderate'"
+                                           decoration-warning="category == 'High'"
+                                           decoration-danger="category in ('VeryHigh', 'Critical')"/>
+                                        <field name="value_display"/>
+                                    </list>
+                                </field>
+                            </group>
+                        </group>
+                    </div>
+
+                    <div invisible="not trustera_computed_at or (not trustera_sanction_ids and trustera_state != 'ok')">
+                        <separator string="Sanctions"/>
+                        <div class="text-success mb-3" invisible="trustera_sanction_ids or trustera_state != 'ok'">
+                            <i class="fa fa-check-circle me-1"/>No sanctions: the company is on none of the sanctions lists Trustera checks.
+                        </div>
+                        <field name="trustera_sanction_ids" readonly="1" nolabel="1" invisible="not trustera_sanction_ids">
+                            <list decoration-danger="1">
+                                <field name="authority"/>
+                                <field name="entry_name"/>
+                                <field name="programme"/>
+                                <field name="listed_on"/>
+                                <field name="url" widget="url" text="Source"/>
+                            </list>
+                        </field>
+                    </div>
+
+                    <div invisible="not trustera_history_ids">
+                        <separator string="Score history"/>
+                        <field name="trustera_history_ids" readonly="1" nolabel="1">
+                            <list>
+                                <field name="computed_at"/>
+                                <field name="score"/>
+                                <field name="category" widget="badge"
+                                       decoration-success="category == 'Low'"
+                                       decoration-info="category == 'Moderate'"
+                                       decoration-warning="category == 'High'"
+                                       decoration-danger="category in ('VeryHigh', 'Critical')"/>
+                                <field name="model_version" optional="hide"/>
+                            </list>
+                        </field>
+                    </div>
+                </page>
+            </notebook>
+        </field>
+    </record>
+
+    <record id="view_partner_tree_trustera" model="ir.ui.view">
+        <field name="name">res.partner.list.trustera</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_tree"/>
+        <field name="arch" type="xml">
+            <list position="inside">
+                <field name="trustera_category" optional="hide" widget="badge"
+                       decoration-success="trustera_category == 'Low'"
+                       decoration-info="trustera_category == 'Moderate'"
+                       decoration-warning="trustera_category == 'High'"
+                       decoration-danger="trustera_category in ('VeryHigh', 'Critical')"/>
+                <field name="trustera_sanction_count" string="Sanctions" optional="hide"
+                       decoration-danger="trustera_sanction_count &gt; 0"/>
+                <field name="trustera_last_check" optional="hide"/>
+            </list>
+        </field>
+    </record>
+</odoo>

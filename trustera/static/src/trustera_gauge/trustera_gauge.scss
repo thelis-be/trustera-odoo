@@ -1,0 +1,139 @@
+// Colours of the categories of the API, from the most reliable (low) to the least (critical), as on trustera-insights.com.
+$trustera-tone-low: #059669;
+$trustera-tone-moderate: #ca8a04;
+$trustera-tone-high: #ea580c;
+$trustera-tone-very-high: #dc2626;
+$trustera-tone-critical: #7f1d1d;
+$trustera-tone-unknown: #64748b;
+
+.o_trustera_gauge {
+    --trustera-tone: #{$trustera-tone-unknown};
+    width: 100%;
+    max-width: 420px;
+    padding: 2px 0 4px;
+
+    &.o_trustera_tone_Low { --trustera-tone: #{$trustera-tone-low}; }
+    &.o_trustera_tone_Moderate { --trustera-tone: #{$trustera-tone-moderate}; }
+    &.o_trustera_tone_High { --trustera-tone: #{$trustera-tone-high}; }
+    &.o_trustera_tone_VeryHigh { --trustera-tone: #{$trustera-tone-very-high}; }
+    &.o_trustera_tone_Critical { --trustera-tone: #{$trustera-tone-critical}; }
+
+    .o_trustera_gauge_head {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 4px 10px;
+        margin-bottom: 12px;
+    }
+
+    .o_trustera_gauge_value {
+        font-size: 1.6rem;
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+        line-height: 1;
+
+        small {
+            margin-left: 2px;
+            color: var(--bs-secondary-color, #6c757d);
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+    }
+
+    .o_trustera_gauge_pill {
+        padding: 2px 10px;
+        border-radius: 99px;
+        background: color-mix(in srgb, var(--trustera-tone) 14%, transparent);
+        color: var(--trustera-tone);
+        font-size: 0.85em;
+        font-weight: 700;
+    }
+
+    .o_trustera_gauge_state {
+        color: var(--bs-secondary-color, #6c757d);
+        font-size: 0.9em;
+    }
+
+    .o_trustera_gauge_actions {
+        display: inline-flex;
+        align-items: baseline;
+        gap: 10px;
+        margin-left: auto;
+        font-size: 0.9em;
+    }
+
+    .o_trustera_gauge_track {
+        position: relative;
+        height: 8px;
+    }
+
+    // One continuous gradient through the five categories, the most reliable (100) on the left.
+    .o_trustera_gauge_bar {
+        position: absolute;
+        inset: 0;
+        border-radius: 99px;
+        background: linear-gradient(
+            90deg,
+            $trustera-tone-low,
+            $trustera-tone-moderate 35%,
+            $trustera-tone-high 55%,
+            $trustera-tone-very-high 78%,
+            $trustera-tone-critical
+        );
+    }
+
+    .o_trustera_gauge_unknown .o_trustera_gauge_bar {
+        opacity: 0.25;
+    }
+
+    .o_trustera_gauge_marker {
+        position: absolute;
+        top: 50%;
+        z-index: 1;
+        animation: o_trustera_gauge_slide 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .o_trustera_gauge_dot {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 18px;
+        height: 18px;
+        border: 3px solid var(--bs-body-bg, #fff);
+        border-radius: 50%;
+        background: var(--trustera-tone);
+        box-shadow:
+            0 0 0 1px color-mix(in srgb, var(--trustera-tone) 40%, transparent),
+            0 3px 8px color-mix(in srgb, var(--trustera-tone) 45%, transparent);
+        transform: translate(-50%, -50%);
+    }
+
+    .o_trustera_gauge_ends {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 8px;
+        color: var(--bs-secondary-color, #6c757d);
+        font-size: 0.75rem;
+    }
+
+    .o_trustera_gauge_sanctions {
+        margin-top: 8px;
+        padding: 4px 10px;
+        border-radius: 6px;
+        background: color-mix(in srgb, #{$trustera-tone-very-high} 12%, transparent);
+        color: $trustera-tone-very-high;
+        font-size: 0.9em;
+    }
+}
+
+@keyframes o_trustera_gauge_slide {
+    from {
+        left: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .o_trustera_gauge .o_trustera_gauge_marker {
+        animation: none;
+    }
+}

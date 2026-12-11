@@ -1,0 +1,978 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* trustera
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20261112\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:49+0000\n"
+"PO-Revision-Date: 2026-11-27 15:49+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: trustera
+#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
+msgid ""
+"<i class=\"fa fa-check-circle me-1\"/>No sanctions: the company is on none "
+"of the sanctions lists Trustera checks."
+msgstr ""
+"<i class=\"fa fa-check-circle me-1\"/>Geen sancties: de onderneming staat op geen enkele sanctielijst die Trustera controleert."
+
+#. module: trustera
+#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
+msgid "<span class=\"o_stat_text\">Trustera</span>"
+msgstr "<span class=\"o_stat_text\">Trustera</span>"
+
+#. module: trustera
+#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
+msgid ""
+"<strong><i class=\"fa fa-ban me-1\"/>Trustera: this company is under "
+"sanctions</strong>"
+msgstr ""
+"<strong><i class=\"fa fa-ban me-1\"/>Trustera: dit bedrijf staat onder "
+"sancties</strong>"
+
+#. module: trustera
+#: model:ir.model.constraint,message:trustera.constraint_trustera_score_history_partner_computed_at_uniq
+msgid "A score is recorded once per computation."
+msgstr "Een score wordt één keer per berekening opgeslagen."
+
+#. module: trustera
+#: model_terms:ir.ui.view,arch_db:trustera.res_config_settings_view_form_trustera
+msgid ""
+"API key of your Trustera organization (Organization > API keys on "
+"trustera-insights.com). A Trustera subscription is required."
+msgstr ""
+"API-sleutel van uw Trustera-organisatie (Organisatie > API-sleutels op "
+"trustera-insights.com). Een Trustera-abonnement is vereist."
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_company_status__active
+msgid "Active"
+msgstr "Actief"
+
+#. module: trustera
+#: model_terms:ir.ui.view,arch_db:trustera.res_config_settings_view_form_trustera
+msgid ""
+"Ask for a confirmation before confirming an invoice of a customer or "
+"supplier with low reliability."
+msgstr ""
+"Om een bevestiging vragen vóór het bevestigen van een factuur van een weinig betrouwbare klant of leverancier."
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__authority
+msgid "Authority"
+msgstr "Autoriteit"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__situation__back_to_profit
+msgid "Back to profit"
+msgstr "Terug naar winst"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_company_status__bankrupt
+msgid "Bankrupt"
+msgstr "Failliet"
+
+#. module: trustera
+#: model_terms:ir.ui.view,arch_db:trustera.view_trustera_post_confirm_form
+msgid "Cancel"
+msgstr "Annuleren"
+
+#. module: trustera
+#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
+msgid "Category"
+msgstr "Categorie"
+
+#. module: trustera
+#. odoo-python
+#: code:addons/trustera/models/account_move.py:0
+msgid "Check its situation before confirming the invoice."
+msgstr "Controleer de situatie voordat u de factuur bevestigt."
+
+#. module: trustera
+#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
+msgid "Check the Trustera tab before doing business with it."
+msgstr "Raadpleeg het tabblad Trustera voordat u zaken doet met dit bedrijf."
+
+#. module: trustera
+#: model:ir.module.module,summary:base.module_trustera
+msgid ""
+"Check the reliability score and sanctions of your customers and suppliers "
+"before you invoice them"
+msgstr ""
+"Controleer de betrouwbaarheidsscore en de sancties van uw klanten en "
+"leveranciers voordat u ze factureert"
+
+#. module: trustera
+#. odoo-javascript
+#: code:addons/trustera/static/src/trustera_gauge/trustera_gauge.xml:0
+#: model_terms:ir.ui.view,arch_db:trustera.view_move_form_trustera
+#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
+msgid "Check with Trustera"
+msgstr "Controleren met Trustera"
+
+#. module: trustera
+#: model_terms:ir.ui.view,arch_db:trustera.view_trustera_post_confirm_form
+msgid "Checked on"
+msgstr "Gecontroleerd op"
+
+#. module: trustera
+#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
+msgid "Company on Trustera"
+msgstr "Onderneming op Trustera"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_state__not_found
+msgid "Company unknown to Trustera"
+msgstr "Onderneming onbekend bij Trustera"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_history__computed_at
+msgid "Computed on"
+msgstr "Berekend op"
+
+#. module: trustera
+#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
+msgid ""
+"Computed on the latest published annual accounts. Each measure is scored "
+"from 0 to 100, on the same scale as the score."
+msgstr ""
+"Berekend op de laatst gepubliceerde jaarrekening. Elke maatstaf krijgt een score van 0 tot 100, op dezelfde schaal als de score."
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_confidence_level
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_confidence_level
+msgid "Score confidence"
+msgstr "Betrouwbaarheidsniveau van de score"
+
+#. module: trustera
+#: model:ir.model,name:trustera.model_res_config_settings
+msgid "Config Settings"
+msgstr "Configuratie-instellingen"
+
+#. module: trustera
+#: model:ir.model,name:trustera.model_trustera_post_confirm
+msgid "Confirm an invoice to a customer with low reliability"
+msgstr "Een factuur voor een weinig betrouwbare klant bevestigen"
+
+#. module: trustera
+#: model_terms:ir.ui.view,arch_db:trustera.view_trustera_post_confirm_form
+msgid "Confirm anyway"
+msgstr "Toch bevestigen"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_res_config_settings__trustera_alert_threshold
+msgid "Confirm invoices to customers at"
+msgstr "Bevestiging vragen vanaf"
+
+#. module: trustera
+#. odoo-python
+#: code:addons/trustera/wizard/trustera_post_confirm.py:0
+msgid "Confirmed although %(partner)s is under sanctions (%(lists)s)."
+msgstr "Bevestigd hoewel %(partner)s onder sancties staat (%(lists)s)."
+
+#. module: trustera
+#. odoo-python
+#: code:addons/trustera/wizard/trustera_post_confirm.py:0
+msgid ""
+"Confirmed despite the Trustera reliability of %(partner)s: %(category)s "
+"(score %(score)s/100)."
+msgstr ""
+"Bevestigd ondanks de Trustera-betrouwbaarheid van %(partner)s: %(category)s (score %(score)s/100)."
+
+#. module: trustera
+#. odoo-python
+#: code:addons/trustera/models/res_config_settings.py:0
+msgid "Connection successful."
+msgstr "Verbinding geslaagd."
+
+#. module: trustera
+#: model:ir.model,name:trustera.model_res_partner
+msgid "Contact"
+msgstr "Contact"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_post_confirm__create_uid
+#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__create_uid
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__create_uid
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_history__create_uid
+msgid "Created by"
+msgstr "Aangemaakt door"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_post_confirm__create_date
+#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__create_date
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__create_date
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_history__create_date
+msgid "Created on"
+msgstr "Aangemaakt op"
+
+#. module: trustera
+#. odoo-python
+#: code:addons/trustera/models/account_move.py:0
+msgid "Customer not checked with Trustera yet."
+msgstr "Klant nog niet gecontroleerd met Trustera."
+
+#. module: trustera
+#. odoo-python
+#: code:addons/trustera/models/account_move.py:0
+msgid "Customer under sanctions (%s)."
+msgstr "Klant onder sancties (%s)."
+
+#. module: trustera
+#. odoo-python
+#: code:addons/trustera/models/account_move.py:0
+msgid "Customer with low reliability"
+msgstr "Weinig betrouwbare klant"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_category_status__definitive
+msgid "Definitive"
+msgstr "Definitief"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_account_move__display_name
+#: model:ir.model.fields,field_description:trustera.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:trustera.field_res_partner__display_name
+#: model:ir.model.fields,field_description:trustera.field_trustera_post_confirm__display_name
+#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__display_name
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__display_name
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_history__display_name
+msgid "Display Name"
+msgstr "Weergavenaam"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_company_status__dissolved
+msgid "Dissolved"
+msgstr "Ontbonden"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__code__efficiency
+msgid "Efficiency"
+msgstr "Efficiëntie"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_category__high
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__category__high
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_history__category__high
+msgid "Fair reliability"
+msgstr "Gemiddelde betrouwbaarheid"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_config_settings__trustera_alert_threshold__high
+msgid "Fair reliability or lower"
+msgstr "Gemiddelde betrouwbaarheid of lager"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_detail_financial_ids
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_detail_financial_ids
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__group__financial
+#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
+msgid "Financial strength"
+msgstr "Financiële soliditeit"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_category__moderate
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__category__moderate
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_history__category__moderate
+msgid "Good reliability"
+msgstr "Goede betrouwbaarheid"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__group
+msgid "Group"
+msgstr "Groep"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__situation__losses_worsening
+msgid "Growing losses"
+msgstr "Toenemende verliezen"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__has_growth
+msgid "Has Growth"
+msgstr "Groei gemeten"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_confidence_level__high
+msgid "High"
+msgstr "Hoog"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_category__low
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__category__low
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_history__category__low
+msgid "High reliability"
+msgstr "Hoge betrouwbaarheid"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_account_move__id
+#: model:ir.model.fields,field_description:trustera.field_res_config_settings__id
+#: model:ir.model.fields,field_description:trustera.field_res_partner__id
+#: model:ir.model.fields,field_description:trustera.field_trustera_post_confirm__id
+#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__id
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__id
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_history__id
+msgid "ID"
+msgstr "ID"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_company_status__inliquidation
+msgid "In liquidation"
+msgstr "In vereffening"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_category_status__insufficient
+msgid "Insufficient data"
+msgstr "Onvoldoende gegevens"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_state__invalid_key
+msgid "Invalid Trustera API key"
+msgstr "Ongeldige Trustera API-sleutel"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_state__invalid_vat
+msgid "Invalid VAT or company number"
+msgstr "Ongeldig btw- of ondernemingsnummer"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_post_confirm__move_ids
+msgid "Invoices"
+msgstr "Facturen"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_post_confirm__flagged_move_ids
+msgid "Invoices to check"
+msgstr "Te controleren facturen"
+
+#. module: trustera
+#: model:ir.model,name:trustera.model_account_move
+msgid "Journal Entry"
+msgstr "Boeking"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_company_status__judicialreorganisation
+msgid "Judicial reorganisation"
+msgstr "Gerechtelijke reorganisatie"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_account_bank_statement_line__trustera_last_check
+#: model:ir.model.fields,field_description:trustera.field_account_move__trustera_last_check
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_last_check
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_last_check
+msgid "Last Trustera check"
+msgstr "Laatste Trustera-controle"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_post_confirm__write_uid
+#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__write_uid
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__write_uid
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_history__write_uid
+msgid "Last Updated by"
+msgstr "Laatst bijgewerkt door"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_post_confirm__write_date
+#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__write_date
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__write_date
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_history__write_date
+msgid "Last Updated on"
+msgstr "Laatst bijgewerkt op"
+
+#. module: trustera
+#. odoo-javascript
+#: code:addons/trustera/static/src/trustera_gauge/trustera_gauge.xml:0
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_company_status
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_company_status
+msgid "Legal status"
+msgstr "Juridische status"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_status_alert
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_status_alert
+msgid "Legal status to check"
+msgstr "Te controleren juridische status"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_category_status__indicative
+msgid "Limited data"
+msgstr "Beperkte gegevens"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__code__liquidity
+msgid "Liquidity"
+msgstr "Liquiditeit"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__list_code
+msgid "List"
+msgstr "Lijst"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__entry_name
+msgid "Listed name"
+msgstr "Vermelde naam"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__listed_on
+msgid "Listed on"
+msgstr "Vermeld op"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_confidence_level__low
+msgid "Low"
+msgstr "Laag"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__code
+msgid "Measure"
+msgstr "Maatstaf"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__value_display
+msgid "Measured"
+msgstr "Gemeten waarde"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_confidence_level__medium
+msgid "Medium"
+msgstr "Gemiddeld"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_history__model_version
+msgid "Model version"
+msgstr "Modelversie"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__situation__moderate_drop
+msgid "Moderate drop"
+msgstr "Matige daling"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_detail_momentum_ids
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_detail_momentum_ids
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__group__momentum
+#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
+msgid "Momentum"
+msgstr "Dynamiek"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_company_name
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_company_name
+msgid "Name on Trustera"
+msgstr "Naam op Trustera"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__situation__near_zero
+msgid "Near zero"
+msgstr "Bijna nul"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__code__result_trend
+msgid "Net result trend"
+msgstr "Trend van het nettoresultaat"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_config_settings__trustera_alert_threshold__never
+msgid "Never"
+msgstr "Nooit"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_state__no_vat
+msgid "No VAT or company number"
+msgstr "Geen btw- of ondernemingsnummer"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_category__unknown
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__category__unknown
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_history__category__unknown
+msgid "Not assessed"
+msgstr "Niet beoordeeld"
+
+#. module: trustera
+#. odoo-javascript
+#: code:addons/trustera/static/src/trustera_gauge/trustera_gauge.xml:0
+msgid "Not checked with Trustera yet"
+msgstr "Nog niet gecontroleerd met Trustera"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__partner_id
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__partner_id
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_history__partner_id
+#: model_terms:ir.ui.view,arch_db:trustera.view_trustera_post_confirm_form
+msgid "Partner"
+msgstr "Relatie"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_category__veryhigh
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__category__veryhigh
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_history__category__veryhigh
+msgid "Poor reliability"
+msgstr "Lage betrouwbaarheid"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_config_settings__trustera_alert_threshold__veryhigh
+msgid "Poor reliability or lower"
+msgstr "Lage betrouwbaarheid of lager"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__code__profitability
+msgid "Profitability"
+msgstr "Rendabiliteit"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__programme
+msgid "Programme"
+msgstr "Programma"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__situation__recovering
+msgid "Recovering"
+msgstr "Herstellend"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__category
+#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
+msgid "Reliability"
+msgstr "Betrouwbaarheid"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_history__category
+msgid "Reliability category"
+msgstr "Betrouwbaarheidscategorie"
+
+#. module: trustera
+#: model_terms:ir.ui.view,arch_db:trustera.res_config_settings_view_form_trustera
+msgid "Reliability check before invoicing"
+msgstr "Betrouwbaarheidscontrole vóór facturatie"
+
+#. module: trustera
+#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
+msgid "Reliability score"
+msgstr "Betrouwbaarheidsscore"
+
+#. module: trustera
+#. odoo-javascript
+#: code:addons/trustera/static/src/trustera_gauge/trustera_gauge.xml:0
+msgid "Reliable"
+msgstr "Betrouwbaar"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__situation__losses_repeated
+msgid "Repeated losses"
+msgstr "Herhaalde verliezen"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__code__revenue_growth
+msgid "Revenue growth"
+msgstr "Omzetgroei"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__growth
+msgid "Revenue growth (share)"
+msgstr "Omzetgroei (aandeel)"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_account_bank_statement_line__trustera_sanction_count
+#: model:ir.model.fields,field_description:trustera.field_account_move__trustera_sanction_count
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_sanction_count
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_sanction_count
+#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
+#: model_terms:ir.ui.view,arch_db:trustera.view_partner_tree_trustera
+#: model_terms:ir.ui.view,arch_db:trustera.view_trustera_post_confirm_form
+msgid "Sanctions"
+msgstr "Sancties"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_sanction_summary
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_sanction_summary
+msgid "Sanctions lists"
+msgstr "Sanctielijsten"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__score_display
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_history__score
+#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
+#: model_terms:ir.ui.view,arch_db:trustera.view_trustera_post_confirm_form
+msgid "Score"
+msgstr "Score"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__score
+msgid "Score (0-100)"
+msgstr "Score (0-100)"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_computed_at
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_computed_at
+msgid "Score computed on"
+msgstr "Score berekend op"
+
+#. module: trustera
+#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
+msgid "Score detail"
+msgstr "Detail van de score"
+
+#. module: trustera
+#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
+msgid "Score history"
+msgstr "Scoregeschiedenis"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_res_config_settings__trustera_cache_hours
+msgid "Score valid for (hours)"
+msgstr "Score geldig (uren)"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__has_score
+msgid "Scored"
+msgstr "Beoordeeld"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_scored
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_scored
+msgid "Scored by Trustera"
+msgstr "Beoordeeld door Trustera"
+
+#. module: trustera
+#. odoo-python
+#: code:addons/trustera/models/account_move.py:0
+msgid "See on Trustera"
+msgstr "Bekijken op Trustera"
+
+#. module: trustera
+#. odoo-javascript
+#: code:addons/trustera/static/src/trustera_gauge/trustera_gauge.xml:0
+msgid "See the company on Trustera"
+msgstr "De onderneming bekijken op Trustera"
+
+#. module: trustera
+#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
+msgid "See the full profile on Trustera"
+msgstr "De volledige fiche op Trustera bekijken"
+
+#. module: trustera
+#. odoo-javascript
+#: code:addons/trustera/static/src/trustera_gauge/trustera_gauge.xml:0
+msgid "See the profile"
+msgstr "Bekijk de fiche"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__sequence
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__sequence
+msgid "Sequence"
+msgstr "Volgorde"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__situation
+msgid "Situation"
+msgstr "Situatie"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__code__solvency
+msgid "Solvency"
+msgstr "Solvabiliteit"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__url
+#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
+msgid "Source"
+msgstr "Bron"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__situation__stable
+msgid "Stable or rising"
+msgstr "Stabiel of stijgend"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__situation__strong_drop
+msgid "Strong drop"
+msgstr "Sterke daling"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_company_status__inactive
+msgid "Struck off"
+msgstr "Doorgehaald"
+
+#. module: trustera
+#. odoo-python
+#: code:addons/trustera/models/account_move.py:0
+msgid "Supplier not checked with Trustera yet."
+msgstr "Leverancier nog niet gecontroleerd met Trustera."
+
+#. module: trustera
+#. odoo-python
+#: code:addons/trustera/models/account_move.py:0
+msgid "Supplier under sanctions (%s)."
+msgstr "Leverancier onder sancties (%s)."
+
+#. module: trustera
+#. odoo-python
+#: code:addons/trustera/models/account_move.py:0
+msgid "Supplier with low reliability"
+msgstr "Weinig betrouwbare leverancier"
+
+#. module: trustera
+#: model_terms:ir.ui.view,arch_db:trustera.res_config_settings_view_form_trustera
+msgid "Test the connection"
+msgstr "Verbinding testen"
+
+#. module: trustera
+#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
+msgid ""
+"This company has not been checked with Trustera yet: add its VAT number, "
+"then click \"Check with Trustera\"."
+msgstr ""
+"Deze onderneming is nog niet gecontroleerd met Trustera: voeg haar btw-nummer toe en klik dan op „Controleren met Trustera”."
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_state__rate_limited
+msgid "Too many requests, try again in a minute"
+msgstr "Te veel verzoeken, probeer het over een minuut opnieuw"
+
+#. module: trustera
+#: model_terms:ir.ui.view,arch_db:trustera.view_trustera_post_confirm_form
+msgid "Total"
+msgstr "Totaal"
+
+#. module: trustera
+#. odoo-python
+#: code:addons/trustera/models/res_config_settings.py:0
+#: code:addons/trustera/models/res_partner.py:0
+#: model:ir.model.fields,field_description:trustera.field_account_bank_statement_line__trustera_score_display
+#: model:ir.model.fields,field_description:trustera.field_account_move__trustera_score_display
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_score_display
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_score_display
+#: model:ir.module.module,shortdesc:base.module_trustera
+#: model_terms:ir.ui.view,arch_db:trustera.res_config_settings_view_form_trustera
+#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
+#: model_terms:ir.ui.view,arch_db:trustera.view_trustera_post_confirm_form
+msgid "Trustera"
+msgstr "Trustera"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_res_config_settings__trustera_api_key
+msgid "Trustera API key"
+msgstr "Trustera API-sleutel"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_account_bank_statement_line__trustera_banner
+#: model:ir.model.fields,field_description:trustera.field_account_move__trustera_banner
+msgid "Trustera Banner"
+msgstr "Trustera-banner"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_account_bank_statement_line__trustera_show_banner
+#: model:ir.model.fields,field_description:trustera.field_account_move__trustera_show_banner
+msgid "Trustera Show Banner"
+msgstr "Trustera-banner tonen"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_res_config_settings__trustera_base_url
+msgid "Trustera URL"
+msgstr "Trustera-URL"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_reliability_label
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_reliability_label
+msgid "Trustera assessment"
+msgstr "Trustera-beoordeling"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_category_status
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_category_status
+msgid "Trustera category status"
+msgstr "Status van de Trustera-categorie"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_confidence
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_confidence
+msgid "Trustera score confidence"
+msgstr "Betrouwbaarheidsniveau van de Trustera-score"
+
+#. module: trustera
+#: model_terms:ir.ui.view,arch_db:trustera.res_config_settings_view_form_trustera
+msgid "Trustera connection"
+msgstr "Verbinding met Trustera"
+
+#. module: trustera
+#. odoo-python
+#: code:addons/trustera/models/res_config_settings.py:0
+msgid "Trustera connection failed: %s"
+msgstr "Verbinding met Trustera mislukt: %s"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_state__error
+msgid "Trustera could not be reached"
+msgstr "Trustera is niet bereikbaar"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_history_ids
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_history_ids
+msgid "Trustera history"
+msgstr "Trustera-historiek"
+
+#. module: trustera
+#. odoo-python
+#: code:addons/trustera/models/res_partner.py:0
+msgid "Trustera history of %s"
+msgstr "Trustera-historiek van %s"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_state__not_configured
+msgid "Trustera is not configured"
+msgstr "Trustera is niet geconfigureerd"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_account_bank_statement_line__trustera_url
+#: model:ir.model.fields,field_description:trustera.field_account_move__trustera_url
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_url
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_url
+msgid "Trustera page"
+msgstr "Trustera-pagina"
+
+#. module: trustera
+#: model_terms:ir.ui.view,arch_db:trustera.view_trustera_post_confirm_form
+msgid ""
+"Trustera rates the reliability of these customers or suppliers as low. Check"
+" their situation before you confirm the invoice."
+msgstr ""
+"Trustera beoordeelt deze klanten of leveranciers als weinig betrouwbaar. Controleer hun situatie voordat u de factuur bevestigt."
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_account_bank_statement_line__trustera_category
+#: model:ir.model.fields,field_description:trustera.field_account_move__trustera_category
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_category
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_category
+msgid "Trustera reliability"
+msgstr "Betrouwbaarheidsniveau van de Trustera-score"
+
+#. module: trustera
+#. odoo-python
+#: code:addons/trustera/models/res_partner.py:0
+msgid ""
+"Trustera reliability changed from %(old)s to %(new)s (score %(score)s/100)."
+msgstr ""
+"Trustera-betrouwbaarheid gewijzigd van %(old)s naar %(new)s (score %(score)s/100)."
+
+#. module: trustera
+#: model:ir.model,name:trustera.model_trustera_sanction
+msgid "Trustera sanction"
+msgstr "Trustera-sanctie"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_sanction_ids
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_sanction_ids
+msgid "Trustera sanctions"
+msgstr "Trustera-sancties"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_score
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_score
+#: model_terms:ir.ui.view,arch_db:trustera.view_trustera_score_history_graph
+msgid "Trustera score"
+msgstr "Trustera-score"
+
+#. module: trustera
+#: model:ir.model,name:trustera.model_trustera_score_detail
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_detail_ids
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_detail_ids
+msgid "Trustera score detail"
+msgstr "Detail van de Trustera-score"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_has_score
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_has_score
+msgid "Trustera score given"
+msgstr "Trustera-score gegeven"
+
+#. module: trustera
+#: model:ir.model,name:trustera.model_trustera_score_history
+msgid "Trustera score history"
+msgstr "Historiek van de Trustera-score"
+
+#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_state
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_state
+msgid "Trustera status"
+msgstr "Trustera-status"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_state__no_subscription
+msgid "Trustera subscription required"
+msgstr "Trustera-abonnement vereist"
+
+#. module: trustera
+#. odoo-python
+#: code:addons/trustera/models/res_partner.py:0
+msgid "Trustera: legal status changed from %(old)s to %(new)s."
+msgstr "Trustera: juridische status gewijzigd van %(old)s naar %(new)s."
+
+#. module: trustera
+#: model:ir.actions.server,name:trustera.ir_cron_trustera_refresh_ir_actions_server
+msgid "Trustera: refresh the scores of the customers with open invoices"
+msgstr "Trustera: scores vernieuwen van klanten met openstaande facturen"
+
+#. module: trustera
+#. odoo-python
+#: code:addons/trustera/models/res_partner.py:0
+msgid "Trustera: this company is under sanctions (%(lists)s)."
+msgstr "Trustera: dit bedrijf staat onder sancties (%(lists)s)."
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__situation__turned_loss
+msgid "Turned to a loss"
+msgstr "Omslag naar verlies"
+
+#. module: trustera
+#. odoo-javascript
+#: code:addons/trustera/static/src/trustera_gauge/trustera_gauge.xml:0
+msgid "Under sanctions"
+msgstr "Onder sancties"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_company_status__unknown
+msgid "Unknown status"
+msgstr "Status onbekend"
+
+#. module: trustera
+#. odoo-javascript
+#: code:addons/trustera/static/src/trustera_gauge/trustera_gauge.xml:0
+msgid "Unreliable"
+msgstr "Onbetrouwbaar"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_state__ok
+msgid "Up to date"
+msgstr "Up-to-date"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_category__critical
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__category__critical
+#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_history__category__critical
+msgid "Very poor reliability"
+msgstr "Zeer lage betrouwbaarheid"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_config_settings__trustera_alert_threshold__critical
+msgid "Very poor reliability only"
+msgstr "Alleen zeer lage betrouwbaarheid"
+
+#. module: trustera
+#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_category_status__reserved
+msgid "With reservations"
+msgstr "Onder voorbehoud"
+
+#. module: trustera
+#. odoo-python
+#: code:addons/trustera/models/account_move.py:0
+msgid "checked on %s"
+msgstr "gecontroleerd op %s"

@@ -1,0 +1,8 @@
+id,name,model_id,group_id/id,operation,domain
+access_trustera_score_history_user,trustera.score.history,trustera.score.history,base.group_user,r,
+access_trustera_score_history_system,trustera.score.history,trustera.score.history,base.group_system,crud,
+access_trustera_post_confirm,trustera.post.confirm,trustera.post.confirm,account.group_account_invoice,cru,
+access_trustera_sanction_user,trustera.sanction,trustera.sanction,base.group_user,r,
+access_trustera_sanction_system,trustera.sanction,trustera.sanction,base.group_system,crud,
+access_trustera_score_detail_user,trustera.score.detail,trustera.score.detail,base.group_user,r,
+access_trustera_score_detail_system,trustera.score.detail,trustera.score.detail,base.group_system,crud,

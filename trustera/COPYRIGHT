@@ -1,0 +1,16 @@
+Trustera for Odoo
+Copyright (c) 2026 Thelis
+
+This module is free software: you can redistribute it and/or modify it under the terms of the
+GNU Lesser General Public License as published by the Free Software Foundation, either version 3
+of the License, or (at your option) any later version.
+
+This module is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without
+even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+Lesser General Public License for more details.
+
+The GNU Lesser General Public License v3 is in the LICENSE file; it supplements the GNU General
+Public License v3, in the COPYING file.
+
+The module works with the Trustera service, which requires a Trustera subscription and an API key:
+the licence covers the code of this module, not the Trustera service or its data.

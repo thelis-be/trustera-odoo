@@ -1,0 +1,23 @@
+# Local test bench of the module: Odoo 20 + PostgreSQL, the module mounted as an addon.
+#   docker compose up -d        -> http://localhost:8069 (create a database, install "Trustera")
+# Run the tests:
+#   docker compose run --rm odoo odoo -d trustera_test -i trustera --test-tags /trustera --stop-after-init --db_host db --db_user odoo --db_password odoo
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: odoo
+      POSTGRES_PASSWORD: odoo
+      POSTGRES_DB: postgres
+  odoo:
+    image: odoo:20
+    depends_on: [db]
+    ports: ["8069:8069"]
+    environment:
+      HOST: db
+      USER: odoo
+      PASSWORD: odoo
+    volumes:
+      - ./:/mnt/extra-addons:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
