@@ -24,8 +24,9 @@
             "trustera/static/src/**/*",
         ],
     },
-    # Odoo Apps: the first image whose name ends with "_screenshot" is the big screenshot of the store page.
-    "images": ["static/description/main_screenshot.png"],
+    # Odoo Apps: the first image is the cover (thumbnail), and the first one whose name ends with "_screenshot" is the
+    # big screenshot of the store page.
+    "images": ["static/description/banner.png", "static/description/main_screenshot.png"],
     "installable": True,
     "application": False,
 }
