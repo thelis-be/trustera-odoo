@@ -7,33 +7,11 @@
         <field name="arch" type="xml">
             <xpath expr="//app[@name='account']" position="inside">
                 <block title="Trustera" name="trustera_setting_container">
-                    <setting string="Trustera connection" groups="base.group_system"
-                             help="API key of your Trustera organization (Organization > API keys on trustera-insights.com). A Trustera subscription is required.">
-                        <div class="content-group">
-                            <div class="row mt-2">
-                                <label for="trustera_api_key" class="col-lg-4 o_light_label"/>
-                                <field name="trustera_api_key" password="True" class="col-lg-8"/>
-                            </div>
-                            <div class="row">
-                                <label for="trustera_base_url" class="col-lg-4 o_light_label"/>
-                                <field name="trustera_base_url" class="col-lg-8"/>
-                            </div>
-                            <button name="action_trustera_test" type="object" string="Test the connection"
-                                    icon="oi-arrow-right" class="btn-link mt-2"/>
-                        </div>
+                    <setting groups="base.group_system" help="API key of your Trustera organization (Organization > API keys on trustera-insights.com). A Trustera subscription is required.">
+                        <field name="trustera_api_key" password="True"/>
                     </setting>
-                    <setting string="Reliability check before invoicing"
-                             help="Ask for a confirmation before confirming an invoice of a customer or supplier with low reliability.">
-                        <div class="content-group">
-                            <div class="row mt-2">
-                                <label for="trustera_alert_threshold" class="col-lg-4 o_light_label"/>
-                                <field name="trustera_alert_threshold" class="col-lg-8"/>
-                            </div>
-                            <div class="row">
-                                <label for="trustera_cache_hours" class="col-lg-4 o_light_label"/>
-                                <field name="trustera_cache_hours" class="col-lg-8"/>
-                            </div>
-                        </div>
+                    <setting help="Ask for a confirmation before confirming an invoice of a customer or supplier with low reliability or under sanctions.">
+                        <field name="trustera_alert_threshold"/>
                     </setting>
                 </block>
             </xpath>

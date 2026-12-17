@@ -11,36 +11,33 @@ an API key.
 **Contact form**
 
 - Automatic check when a company is created, and again when its VAT number, company registry or country changes.
-  When the identifier changes, the data of the previous company (history, sanctions, score detail) is cleared.
-- Gauge in the header of the form: score, reliability category, a gradient bar from green to red, a link to the
-  Trustera profile and a button to check again. An alert shows when the company is bankrupt, in liquidation, in
-  judicial reorganisation, dissolved or struck off.
-- Red banner, gauge alert and chatter note when the company is under sanctions (confirmed match with an active UN, EU,
-  OFAC, UK or national sanctions list).
-- Smart button with the score (`72/100`) that opens the score history as a graph and a list.
-- *Trustera* tab with:
-  - the reliability: score, category, category status, score confidence;
-  - the company on Trustera: name, legal status, computation date, last check;
-  - the score detail, with the Trustera Pro plan only: financial strength (liquidity, solvency, efficiency,
-    profitability) and momentum (net result trend, revenue growth);
-  - the sanctions, or a confirmation that there are none;
-  - the score history.
-- Chatter notes when the reliability category or the legal status changes.
+  When the identifier changes, the data of the previous company is cleared.
+- Banner in the header of the form: score, reliability, an alarming legal status (bankrupt, in liquidation, in
+  judicial reorganisation, dissolved or struck off), date of the check and link to the Trustera profile; plus a red
+  alert when the company is under sanctions (confirmed match with an active UN, EU, OFAC, UK or national sanctions list).
+- Smart button with the score (`72/100`) that checks the company again.
+- *Trustera* tab with the card of the company written by Trustera: score and confidence, legal status, sanctions (or
+  a confirmation that there are none), the score detail (Trustera Pro plan only: liquidity, solvency, efficiency,
+  profitability, net result trend, revenue growth), the latest points of the score history and the link to the full
+  profile.
+- Optional columns in the list of contacts: reliability, sanctions lists, last check.
 
 **Invoices and vendor bills**
 
-- Banner on drafts, coloured by the reliability, with the score, category, last check and link.
-- The score is refreshed when the partner is selected, if it is older than the configured validity.
+- Banner on drafts, coloured by the reliability, with the score, reliability, date of the check and link.
+- The score is refreshed when the partner is selected, if it is older than 24 hours.
 - The *Confirm* button asks for a confirmation when the partner's reliability is at or below the configured threshold,
   or when the partner is under sanctions. If the user confirms anyway, a note is left on the invoice. The module warns
   but never blocks, and does not interfere with invoices posted by code (sales, imports, API).
 
-**Background refresh**
+**Keeping up to date**
 
-- Every hour, customers with an open invoice whose check is stale are refreshed (100 per run).
+- A score is refreshed when it is used and older than 24 hours: on an invoice, on its confirmation, and with the
+  *Check with Trustera* button. The module runs no scheduled task: to be warned when a customer or supplier gets into
+  trouble, follow it in the Trustera watchlist, which sends alerts by e-mail.
 
 Contacts of a company share its data. Partners without an identifier and bulk operations (imports, more than 20
-partners at once) are not checked on the fly: the scheduled refresh and the invoices take care of them.
+partners at once) are not checked on the fly: the invoices and the button take care of them.
 
 Translations: French and Dutch.
 
@@ -61,10 +58,12 @@ Translations: French and Dutch.
 1. On trustera-insights.com, an administrator of your organization creates a key in **Organization › API keys**. The key is
    shown only once.
 2. In Odoo, go to **Invoicing › Configuration › Settings › Trustera**:
-   - paste the key (the URL defaults to `https://trustera-insights.com`);
-   - click **Test the connection**;
-   - choose when invoices need a confirmation (default: fair reliability or lower) and how long a score stays valid
-     (default: 24 hours).
+   - paste the key; the **Check with Trustera** button of a contact then tells whether it works;
+   - choose when invoices need a confirmation (default: fair reliability or lower).
+
+Two system parameters (**Settings › Technical › System Parameters**) cover the other cases: `trustera.cache_hours`,
+how long a score stays valid (default: 24), and `trustera.base_url`, the address of Trustera (default:
+`https://trustera-insights.com`).
 
 ## How it works
 
@@ -72,10 +71,11 @@ Partners are identified by their VAT number (`BE0477472701`). Without a country 
 with the partner's country, then the company registry when a localization provides that field.
 
 The module calls the Trustera integration API with the header `Authorization: Bearer <API key>`:
-
-- `GET /api/integrations/v1/companies/{country}/{number}`: the company, its score, legal status, sanctions and, for
-  the Pro plan, the score detail;
-- `GET /api/integrations/v1/companies/{country}/{number}/history`: the score history.
+`GET /api/integrations/v1/odoo/companies/{country}/{number}?lang=fr|nl|en`, the endpoint of the Odoo module. The answer
+gives the score, the category, the sanctions, the labels in the language of the user and two HTML blocks written for
+Odoo, the card of the Trustera tab and the banner,
+that the module stores and shows as they are (through Odoo's HTML sanitizer). The module thus keeps no layout or
+translation of the Trustera data: Odoo bills the maintenance of custom code by line (`odoo-bin cloc`).
 
 | Response | State shown in Odoo |
 |---|---|
@@ -89,7 +89,7 @@ The module calls the Trustera integration API with the header `Authorization: Be
 An error never blocks the entry or the confirmation of an invoice.
 
 **Data sent to Trustera**: only the country and the VAT or company number of the partners checked, and a language code
-(French, Dutch or English) for the profile link. No other data of your database leaves Odoo.
+(French, Dutch or English) for the labels and the HTML. No other data of your database leaves Odoo.
 
 ## Development
 
@@ -113,6 +113,9 @@ docker compose -p trustera-odoo up -d
 
 To use a Trustera API running on the host, set the Trustera URL to `http://host.docker.internal:<port>`.
 
+Upgrading from 1.x drops the score history, sanctions and detail models of the module; the migration script makes
+every partner be checked again, so that it gets the card and the banner.
+
 After a change that adds a field, a model or a view, update the module on your database, or Odoo answers
 "Internal Server Error":
 
@@ -134,33 +137,14 @@ odoo i18n export -d <database> -o trustera/i18n/trustera.pot trustera
 
 - Access rights in `security/ir.access.csv` (model `ir.access`).
 - Parameters read with `ir.config_parameter.get_str` / `get_int`.
-- Constraints declared with `models.Constraint`.
 - No core `company_registry` field.
-- The web client runs Owl 3: the `trustera_gauge` widget declares its props with `useProps`, its state with `proxy`,
-  and its template reaches the component through `this.`.
+- Icons are Material Symbols: `icon="refresh"`, not `icon="fa-refresh"`; `<i class="fa ...">` is no longer drawn.
+- Html fields keep inline colours only with `sanitize_style=True`.
 
 ### Screenshots of the Odoo Apps page
 
-The images in `trustera/static/description/` come from a demo database with fictitious companies (`tools/store_seed.py`).
-Never show a real company as unreliable or sanctioned in a public image.
-
-```bash
-docker compose -p trustera-odoo run --rm odoo odoo -d trustera_store -i trustera --stop-after-init \
-    --db_host db --db_user odoo --db_password odoo
-docker compose -p trustera-odoo run --rm -T --entrypoint sh odoo -c "odoo shell -d trustera_store \
-    --db_host db --db_user odoo --db_password odoo --no-http < /mnt/extra-addons/tools/store_seed.py"
-docker compose -p trustera-odoo run --rm -p 8070:8069 odoo odoo -d trustera_store \
-    --db-filter "^trustera_store$" --db_host db --db_user odoo --db_password odoo
-```
-
-Then, once the server is up (Chrome and Node.js 22 required):
-
-```bash
-node tools/store_screenshots.mjs http://localhost:8070 trustera_store trustera/static/description
-```
-
-The script signs in to the local demo database as `admin`/`admin`, hides the Odoo onboarding tour and saves the
-images. Drop the database afterwards: `docker exec trustera-odoo-db-1 dropdb -U odoo --force trustera_store`.
+The images in `trustera/static/description/` come from a demo database with fictitious companies. Never show a real
+company as unreliable or sanctioned in a public image.
 
 ## Contributing
 

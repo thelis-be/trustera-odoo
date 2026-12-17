@@ -18,88 +18,34 @@ msgstr ""
 
 #. module: trustera
 #: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
-msgid ""
-"<i class=\"fa fa-check-circle me-1\"/>No sanctions: the company is on none "
-"of the sanctions lists Trustera checks."
-msgstr ""
-"<i class=\"fa fa-check-circle me-1\"/>Aucune sanction : l'entreprise ne figure sur aucune des listes de sanctions vérifiées par Trustera."
-
-#. module: trustera
-#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
 msgid "<span class=\"o_stat_text\">Trustera</span>"
 msgstr "<span class=\"o_stat_text\">Trustera</span>"
 
 #. module: trustera
-#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
-msgid ""
-"<strong><i class=\"fa fa-ban me-1\"/>Trustera: this company is under "
-"sanctions</strong>"
-msgstr ""
-"<strong><i class=\"fa fa-ban me-1\"/>Trustera : cette entreprise fait "
-"l'objet de sanctions</strong>"
-
-#. module: trustera
-#: model:ir.model.constraint,message:trustera.constraint_trustera_score_history_partner_computed_at_uniq
-msgid "A score is recorded once per computation."
-msgstr "Un score n'est enregistré qu'une fois par calcul."
+#: model_terms:ir.ui.view,arch_db:trustera.view_move_form_trustera
+msgid "<span invisible=\"trustera_state\">not checked yet</span>"
+msgstr "<span invisible=\"trustera_state\">pas encore vérifié</span>"
 
 #. module: trustera
 #: model_terms:ir.ui.view,arch_db:trustera.res_config_settings_view_form_trustera
 msgid ""
-"API key of your Trustera organization (Organization > API keys on "
-"trustera-insights.com). A Trustera subscription is required."
+"API key of your Trustera organization (Organization > API keys on trustera-"
+"insights.com). A Trustera subscription is required."
 msgstr ""
 "Clé API de votre organisation Trustera (Organisation > Clés API sur "
 "trustera-insights.com). Un abonnement Trustera est requis."
 
 #. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_company_status__active
-msgid "Active"
-msgstr "En activité"
-
-#. module: trustera
 #: model_terms:ir.ui.view,arch_db:trustera.res_config_settings_view_form_trustera
 msgid ""
 "Ask for a confirmation before confirming an invoice of a customer or "
-"supplier with low reliability."
-msgstr ""
-"Demander une confirmation avant de valider une facture d'un client ou fournisseur peu fiable."
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__authority
-msgid "Authority"
-msgstr "Autorité"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__situation__back_to_profit
-msgid "Back to profit"
-msgstr "Retour au bénéfice"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_company_status__bankrupt
-msgid "Bankrupt"
-msgstr "En faillite"
+"supplier with low reliability or under sanctions."
+msgstr "Demander une confirmation avant de valider une facture d'un client ou d'un fournisseur peu fiable ou sous sanctions."
 
 #. module: trustera
 #: model_terms:ir.ui.view,arch_db:trustera.view_trustera_post_confirm_form
 msgid "Cancel"
 msgstr "Annuler"
-
-#. module: trustera
-#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
-msgid "Category"
-msgstr "Catégorie"
-
-#. module: trustera
-#. odoo-python
-#: code:addons/trustera/models/account_move.py:0
-msgid "Check its situation before confirming the invoice."
-msgstr "Vérifiez sa situation avant de valider la facture."
-
-#. module: trustera
-#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
-msgid "Check the Trustera tab before doing business with it."
-msgstr "Consultez l'onglet Trustera avant de traiter avec elle."
 
 #. module: trustera
 #: model:ir.module.module,summary:base.module_trustera
@@ -111,46 +57,15 @@ msgstr ""
 "fournisseurs avant de les facturer"
 
 #. module: trustera
-#. odoo-javascript
-#: code:addons/trustera/static/src/trustera_gauge/trustera_gauge.xml:0
 #: model_terms:ir.ui.view,arch_db:trustera.view_move_form_trustera
 #: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
 msgid "Check with Trustera"
 msgstr "Vérifier avec Trustera"
 
 #. module: trustera
-#: model_terms:ir.ui.view,arch_db:trustera.view_trustera_post_confirm_form
-msgid "Checked on"
-msgstr "Vérifié le"
-
-#. module: trustera
-#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
-msgid "Company on Trustera"
-msgstr "Entreprise sur Trustera"
-
-#. module: trustera
 #: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_state__not_found
 msgid "Company unknown to Trustera"
 msgstr "Entreprise inconnue de Trustera"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_history__computed_at
-msgid "Computed on"
-msgstr "Calculé le"
-
-#. module: trustera
-#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
-msgid ""
-"Computed on the latest published annual accounts. Each measure is scored "
-"from 0 to 100, on the same scale as the score."
-msgstr ""
-"Calculé sur les derniers comptes annuels publiés. Chaque mesure est notée de 0 à 100, sur la même échelle que le score."
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_confidence_level
-#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_confidence_level
-msgid "Score confidence"
-msgstr "Confiance du score"
 
 #. module: trustera
 #: model:ir.model,name:trustera.model_res_config_settings
@@ -159,7 +74,7 @@ msgstr "Paramètres de configuration"
 
 #. module: trustera
 #: model:ir.model,name:trustera.model_trustera_post_confirm
-msgid "Confirm an invoice to a customer with low reliability"
+msgid "Confirm an invoice to a partner with low reliability"
 msgstr "Valider une facture pour un client peu fiable"
 
 #. module: trustera
@@ -169,29 +84,16 @@ msgstr "Valider quand même"
 
 #. module: trustera
 #: model:ir.model.fields,field_description:trustera.field_res_config_settings__trustera_alert_threshold
-msgid "Confirm invoices to customers at"
+msgid "Confirm invoices at"
 msgstr "Demander confirmation à partir de"
 
 #. module: trustera
 #. odoo-python
 #: code:addons/trustera/wizard/trustera_post_confirm.py:0
-msgid "Confirmed although %(partner)s is under sanctions (%(lists)s)."
-msgstr "Validée bien que %(partner)s fasse l'objet de sanctions (%(lists)s)."
-
-#. module: trustera
-#. odoo-python
-#: code:addons/trustera/wizard/trustera_post_confirm.py:0
 msgid ""
-"Confirmed despite the Trustera reliability of %(partner)s: %(category)s "
-"(score %(score)s/100)."
-msgstr ""
-"Validée malgré la fiabilité Trustera de %(partner)s : %(category)s (score %(score)s/100)."
-
-#. module: trustera
-#. odoo-python
-#: code:addons/trustera/models/res_config_settings.py:0
-msgid "Connection successful."
-msgstr "Connexion réussie."
+"Confirmed despite the Trustera check of %(partner)s: %(score)s - "
+"%(reliability)s. Sanctions: %(sanctions)s."
+msgstr "Validée malgré la vérification Trustera de %(partner)s : %(score)s - %(reliability)s. Sanctions : %(sanctions)s."
 
 #. module: trustera
 #: model:ir.model,name:trustera.model_res_partner
@@ -200,70 +102,21 @@ msgstr "Contact"
 
 #. module: trustera
 #: model:ir.model.fields,field_description:trustera.field_trustera_post_confirm__create_uid
-#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__create_uid
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__create_uid
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_history__create_uid
 msgid "Created by"
 msgstr "Créé par"
 
 #. module: trustera
 #: model:ir.model.fields,field_description:trustera.field_trustera_post_confirm__create_date
-#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__create_date
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__create_date
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_history__create_date
 msgid "Created on"
 msgstr "Créé le"
-
-#. module: trustera
-#. odoo-python
-#: code:addons/trustera/models/account_move.py:0
-msgid "Customer not checked with Trustera yet."
-msgstr "Client pas encore vérifié avec Trustera."
-
-#. module: trustera
-#. odoo-python
-#: code:addons/trustera/models/account_move.py:0
-msgid "Customer under sanctions (%s)."
-msgstr "Client sous sanctions (%s)."
-
-#. module: trustera
-#. odoo-python
-#: code:addons/trustera/models/account_move.py:0
-msgid "Customer with low reliability"
-msgstr "Client peu fiable"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_category_status__definitive
-msgid "Definitive"
-msgstr "Définitive"
 
 #. module: trustera
 #: model:ir.model.fields,field_description:trustera.field_account_move__display_name
 #: model:ir.model.fields,field_description:trustera.field_res_config_settings__display_name
 #: model:ir.model.fields,field_description:trustera.field_res_partner__display_name
 #: model:ir.model.fields,field_description:trustera.field_trustera_post_confirm__display_name
-#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__display_name
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__display_name
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_history__display_name
 msgid "Display Name"
 msgstr "Nom affiché"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_company_status__dissolved
-msgid "Dissolved"
-msgstr "Dissoute"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__code__efficiency
-msgid "Efficiency"
-msgstr "Efficacité"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_category__high
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__category__high
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_history__category__high
-msgid "Fair reliability"
-msgstr "Fiabilité moyenne"
 
 #. module: trustera
 #: model:ir.model.fields.selection,name:trustera.selection__res_config_settings__trustera_alert_threshold__high
@@ -271,67 +124,12 @@ msgid "Fair reliability or lower"
 msgstr "Fiabilité moyenne ou inférieure"
 
 #. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_detail_financial_ids
-#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_detail_financial_ids
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__group__financial
-#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
-msgid "Financial strength"
-msgstr "Solidité financière"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_category__moderate
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__category__moderate
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_history__category__moderate
-msgid "Good reliability"
-msgstr "Fiabilité bonne"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__group
-msgid "Group"
-msgstr "Groupe"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__situation__losses_worsening
-msgid "Growing losses"
-msgstr "Pertes qui s'aggravent"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__has_growth
-msgid "Has Growth"
-msgstr "Croissance mesurée"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_confidence_level__high
-msgid "High"
-msgstr "Élevée"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_category__low
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__category__low
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_history__category__low
-msgid "High reliability"
-msgstr "Fiabilité haute"
-
-#. module: trustera
 #: model:ir.model.fields,field_description:trustera.field_account_move__id
 #: model:ir.model.fields,field_description:trustera.field_res_config_settings__id
 #: model:ir.model.fields,field_description:trustera.field_res_partner__id
 #: model:ir.model.fields,field_description:trustera.field_trustera_post_confirm__id
-#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__id
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__id
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_history__id
 msgid "ID"
 msgstr "ID"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_company_status__inliquidation
-msgid "In liquidation"
-msgstr "En liquidation"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_category_status__insufficient
-msgid "Insufficient data"
-msgstr "Données insuffisantes"
 
 #. module: trustera
 #: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_state__invalid_key
@@ -359,13 +157,6 @@ msgid "Journal Entry"
 msgstr "Pièce comptable"
 
 #. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_company_status__judicialreorganisation
-msgid "Judicial reorganisation"
-msgstr "Réorganisation judiciaire"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_account_bank_statement_line__trustera_last_check
-#: model:ir.model.fields,field_description:trustera.field_account_move__trustera_last_check
 #: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_last_check
 #: model:ir.model.fields,field_description:trustera.field_res_users__trustera_last_check
 msgid "Last Trustera check"
@@ -373,112 +164,19 @@ msgstr "Dernière vérification Trustera"
 
 #. module: trustera
 #: model:ir.model.fields,field_description:trustera.field_trustera_post_confirm__write_uid
-#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__write_uid
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__write_uid
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_history__write_uid
 msgid "Last Updated by"
 msgstr "Dernière modification par"
 
 #. module: trustera
 #: model:ir.model.fields,field_description:trustera.field_trustera_post_confirm__write_date
-#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__write_date
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__write_date
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_history__write_date
 msgid "Last Updated on"
 msgstr "Dernière modification le"
 
 #. module: trustera
-#. odoo-javascript
-#: code:addons/trustera/static/src/trustera_gauge/trustera_gauge.xml:0
-#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_company_status
-#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_company_status
-msgid "Legal status"
-msgstr "Statut juridique"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_status_alert
-#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_status_alert
-msgid "Legal status to check"
-msgstr "Statut juridique à vérifier"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_category_status__indicative
-msgid "Limited data"
-msgstr "Données limitées"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__code__liquidity
-msgid "Liquidity"
-msgstr "Liquidité"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__list_code
-msgid "List"
-msgstr "Liste"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__entry_name
-msgid "Listed name"
-msgstr "Nom listé"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__listed_on
-msgid "Listed on"
-msgstr "Inscrit le"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_confidence_level__low
-msgid "Low"
-msgstr "Faible"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__code
-msgid "Measure"
-msgstr "Mesure"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__value_display
-msgid "Measured"
-msgstr "Valeur mesurée"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_confidence_level__medium
-msgid "Medium"
-msgstr "Moyenne"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_history__model_version
-msgid "Model version"
-msgstr "Version du modèle"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__situation__moderate_drop
-msgid "Moderate drop"
-msgstr "Baisse modérée"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_detail_momentum_ids
-#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_detail_momentum_ids
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__group__momentum
-#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
-msgid "Momentum"
-msgstr "Dynamique"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_company_name
-#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_company_name
-msgid "Name on Trustera"
-msgstr "Nom sur Trustera"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__situation__near_zero
-msgid "Near zero"
-msgstr "Proche de zéro"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__code__result_trend
-msgid "Net result trend"
-msgstr "Tendance du résultat net"
+#. odoo-python
+#: code:addons/trustera/models/account_move.py:0
+msgid "Low reliability or sanctions"
+msgstr "Fiabilité basse ou sanctions"
 
 #. module: trustera
 #: model:ir.model.fields.selection,name:trustera.selection__res_config_settings__trustera_alert_threshold__never
@@ -491,32 +189,9 @@ msgid "No VAT or company number"
 msgstr "Pas de numéro de TVA ou d'entreprise"
 
 #. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_category__unknown
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__category__unknown
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_history__category__unknown
-msgid "Not assessed"
-msgstr "Non évalué"
-
-#. module: trustera
-#. odoo-javascript
-#: code:addons/trustera/static/src/trustera_gauge/trustera_gauge.xml:0
-msgid "Not checked with Trustera yet"
-msgstr "Pas encore vérifié avec Trustera"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__partner_id
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__partner_id
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_history__partner_id
 #: model_terms:ir.ui.view,arch_db:trustera.view_trustera_post_confirm_form
 msgid "Partner"
 msgstr "Partenaire"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_category__veryhigh
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__category__veryhigh
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_history__category__veryhigh
-msgid "Poor reliability"
-msgstr "Fiabilité basse"
 
 #. module: trustera
 #: model:ir.model.fields.selection,name:trustera.selection__res_config_settings__trustera_alert_threshold__veryhigh
@@ -524,206 +199,27 @@ msgid "Poor reliability or lower"
 msgstr "Fiabilité basse ou inférieure"
 
 #. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__code__profitability
-msgid "Profitability"
-msgstr "Rentabilité"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__programme
-msgid "Programme"
-msgstr "Programme"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__situation__recovering
-msgid "Recovering"
-msgstr "En redressement"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__category
-#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
+#: model_terms:ir.ui.view,arch_db:trustera.view_trustera_post_confirm_form
 msgid "Reliability"
 msgstr "Fiabilité"
 
 #. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_history__category
-msgid "Reliability category"
-msgstr "Catégorie de fiabilité"
-
-#. module: trustera
-#: model_terms:ir.ui.view,arch_db:trustera.res_config_settings_view_form_trustera
-msgid "Reliability check before invoicing"
-msgstr "Contrôle de fiabilité avant facturation"
-
-#. module: trustera
-#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
-msgid "Reliability score"
-msgstr "Score de fiabilité"
-
-#. module: trustera
-#. odoo-javascript
-#: code:addons/trustera/static/src/trustera_gauge/trustera_gauge.xml:0
-msgid "Reliable"
-msgstr "Fiable"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__situation__losses_repeated
-msgid "Repeated losses"
-msgstr "Pertes répétées"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__code__revenue_growth
-msgid "Revenue growth"
-msgstr "Croissance du chiffre d'affaires"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__growth
-msgid "Revenue growth (share)"
-msgstr "Croissance du chiffre d'affaires (part)"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_account_bank_statement_line__trustera_sanction_count
-#: model:ir.model.fields,field_description:trustera.field_account_move__trustera_sanction_count
-#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_sanction_count
-#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_sanction_count
-#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
-#: model_terms:ir.ui.view,arch_db:trustera.view_partner_tree_trustera
 #: model_terms:ir.ui.view,arch_db:trustera.view_trustera_post_confirm_form
 msgid "Sanctions"
 msgstr "Sanctions"
 
 #. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_sanction_summary
-#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_sanction_summary
+#: model:ir.model.fields,field_description:trustera.field_account_bank_statement_line__trustera_sanctions
+#: model:ir.model.fields,field_description:trustera.field_account_move__trustera_sanctions
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_sanctions
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_sanctions
 msgid "Sanctions lists"
 msgstr "Listes de sanctions"
 
 #. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__score_display
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_history__score
-#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
 #: model_terms:ir.ui.view,arch_db:trustera.view_trustera_post_confirm_form
 msgid "Score"
 msgstr "Score"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__score
-msgid "Score (0-100)"
-msgstr "Score (0-100)"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_computed_at
-#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_computed_at
-msgid "Score computed on"
-msgstr "Score calculé le"
-
-#. module: trustera
-#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
-msgid "Score detail"
-msgstr "Détail du score"
-
-#. module: trustera
-#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
-msgid "Score history"
-msgstr "Historique du score"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_res_config_settings__trustera_cache_hours
-msgid "Score valid for (hours)"
-msgstr "Score valable (heures)"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__has_score
-msgid "Scored"
-msgstr "Évaluée"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_scored
-#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_scored
-msgid "Scored by Trustera"
-msgstr "Noté par Trustera"
-
-#. module: trustera
-#. odoo-python
-#: code:addons/trustera/models/account_move.py:0
-msgid "See on Trustera"
-msgstr "Voir sur Trustera"
-
-#. module: trustera
-#. odoo-javascript
-#: code:addons/trustera/static/src/trustera_gauge/trustera_gauge.xml:0
-msgid "See the company on Trustera"
-msgstr "Voir la fiche sur Trustera"
-
-#. module: trustera
-#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
-msgid "See the full profile on Trustera"
-msgstr "Voir la fiche complète sur Trustera"
-
-#. module: trustera
-#. odoo-javascript
-#: code:addons/trustera/static/src/trustera_gauge/trustera_gauge.xml:0
-msgid "See the profile"
-msgstr "Voir la fiche"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__sequence
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__sequence
-msgid "Sequence"
-msgstr "Séquence"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_trustera_score_detail__situation
-msgid "Situation"
-msgstr "Situation"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__code__solvency
-msgid "Solvency"
-msgstr "Solvabilité"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_trustera_sanction__url
-#: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
-msgid "Source"
-msgstr "Source"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__situation__stable
-msgid "Stable or rising"
-msgstr "Stable ou en hausse"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__situation__strong_drop
-msgid "Strong drop"
-msgstr "Forte baisse"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_company_status__inactive
-msgid "Struck off"
-msgstr "Radiée"
-
-#. module: trustera
-#. odoo-python
-#: code:addons/trustera/models/account_move.py:0
-msgid "Supplier not checked with Trustera yet."
-msgstr "Fournisseur pas encore vérifié avec Trustera."
-
-#. module: trustera
-#. odoo-python
-#: code:addons/trustera/models/account_move.py:0
-msgid "Supplier under sanctions (%s)."
-msgstr "Fournisseur sous sanctions (%s)."
-
-#. module: trustera
-#. odoo-python
-#: code:addons/trustera/models/account_move.py:0
-msgid "Supplier with low reliability"
-msgstr "Fournisseur peu fiable"
-
-#. module: trustera
-#: model_terms:ir.ui.view,arch_db:trustera.res_config_settings_view_form_trustera
-msgid "Test the connection"
-msgstr "Tester la connexion"
 
 #. module: trustera
 #: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
@@ -731,7 +227,8 @@ msgid ""
 "This company has not been checked with Trustera yet: add its VAT number, "
 "then click \"Check with Trustera\"."
 msgstr ""
-"Cette entreprise n'a pas encore été vérifiée avec Trustera : ajoutez son numéro de TVA, puis cliquez sur « Vérifier avec Trustera »."
+"Cette entreprise n'a pas encore été vérifiée avec Trustera : ajoutez son "
+"numéro de TVA, puis cliquez sur « Vérifier avec Trustera »."
 
 #. module: trustera
 #: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_state__rate_limited
@@ -744,9 +241,6 @@ msgid "Total"
 msgstr "Total"
 
 #. module: trustera
-#. odoo-python
-#: code:addons/trustera/models/res_config_settings.py:0
-#: code:addons/trustera/models/res_partner.py:0
 #: model:ir.model.fields,field_description:trustera.field_account_bank_statement_line__trustera_score_display
 #: model:ir.model.fields,field_description:trustera.field_account_move__trustera_score_display
 #: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_score_display
@@ -754,7 +248,6 @@ msgstr "Total"
 #: model:ir.module.module,shortdesc:base.module_trustera
 #: model_terms:ir.ui.view,arch_db:trustera.res_config_settings_view_form_trustera
 #: model_terms:ir.ui.view,arch_db:trustera.view_partner_form_trustera
-#: model_terms:ir.ui.view,arch_db:trustera.view_trustera_post_confirm_form
 msgid "Trustera"
 msgstr "Trustera"
 
@@ -766,48 +259,16 @@ msgstr "Clé API Trustera"
 #. module: trustera
 #: model:ir.model.fields,field_description:trustera.field_account_bank_statement_line__trustera_banner
 #: model:ir.model.fields,field_description:trustera.field_account_move__trustera_banner
-msgid "Trustera Banner"
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_banner
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_banner
+msgid "Trustera banner"
 msgstr "Bandeau Trustera"
 
 #. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_account_bank_statement_line__trustera_show_banner
-#: model:ir.model.fields,field_description:trustera.field_account_move__trustera_show_banner
-msgid "Trustera Show Banner"
-msgstr "Afficher le bandeau Trustera"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_res_config_settings__trustera_base_url
-msgid "Trustera URL"
-msgstr "URL de Trustera"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_reliability_label
-#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_reliability_label
-msgid "Trustera assessment"
-msgstr "Évaluation Trustera"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_category_status
-#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_category_status
-msgid "Trustera category status"
-msgstr "Statut de la catégorie Trustera"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_confidence
-#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_confidence
-msgid "Trustera score confidence"
-msgstr "Confiance du score Trustera"
-
-#. module: trustera
-#: model_terms:ir.ui.view,arch_db:trustera.res_config_settings_view_form_trustera
-msgid "Trustera connection"
-msgstr "Connexion à Trustera"
-
-#. module: trustera
-#. odoo-python
-#: code:addons/trustera/models/res_config_settings.py:0
-msgid "Trustera connection failed: %s"
-msgstr "Échec de la connexion à Trustera : %s"
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_category
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_category
+msgid "Trustera category"
+msgstr "Fiabilité Trustera"
 
 #. module: trustera
 #: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_state__error
@@ -815,91 +276,35 @@ msgid "Trustera could not be reached"
 msgstr "Trustera est injoignable"
 
 #. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_history_ids
-#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_history_ids
-msgid "Trustera history"
-msgstr "Historique Trustera"
-
-#. module: trustera
-#. odoo-python
-#: code:addons/trustera/models/res_partner.py:0
-msgid "Trustera history of %s"
-msgstr "Historique Trustera de %s"
-
-#. module: trustera
 #: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_state__not_configured
 msgid "Trustera is not configured"
 msgstr "Trustera n'est pas configuré"
 
 #. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_account_bank_statement_line__trustera_url
-#: model:ir.model.fields,field_description:trustera.field_account_move__trustera_url
-#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_url
-#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_url
-msgid "Trustera page"
-msgstr "Fiche Trustera"
-
-#. module: trustera
 #: model_terms:ir.ui.view,arch_db:trustera.view_trustera_post_confirm_form
 msgid ""
-"Trustera rates the reliability of these customers or suppliers as low. Check"
-" their situation before you confirm the invoice."
-msgstr ""
-"Trustera juge ces clients ou fournisseurs peu fiables. Vérifiez leur situation avant de valider la facture."
+"Trustera rates the reliability of these customers or suppliers as low, or "
+"finds them under sanctions. Check their situation before you confirm the "
+"invoice."
+msgstr "Trustera juge la fiabilité de ces clients ou fournisseurs basse, ou les trouve sous sanctions. Vérifiez leur situation avant de valider la facture."
 
 #. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_account_bank_statement_line__trustera_category
-#: model:ir.model.fields,field_description:trustera.field_account_move__trustera_category
-#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_category
-#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_category
+#: model:ir.model.fields,field_description:trustera.field_account_bank_statement_line__trustera_reliability
+#: model:ir.model.fields,field_description:trustera.field_account_move__trustera_reliability
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_reliability
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_reliability
 msgid "Trustera reliability"
 msgstr "Fiabilité Trustera"
 
 #. module: trustera
-#. odoo-python
-#: code:addons/trustera/models/res_partner.py:0
-msgid ""
-"Trustera reliability changed from %(old)s to %(new)s (score %(score)s/100)."
-msgstr ""
-"La fiabilité Trustera est passée de %(old)s à %(new)s (score %(score)s/100)."
-
-#. module: trustera
-#: model:ir.model,name:trustera.model_trustera_sanction
-msgid "Trustera sanction"
-msgstr "Sanction Trustera"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_sanction_ids
-#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_sanction_ids
-msgid "Trustera sanctions"
-msgstr "Sanctions Trustera"
-
-#. module: trustera
 #: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_score
 #: model:ir.model.fields,field_description:trustera.field_res_users__trustera_score
-#: model_terms:ir.ui.view,arch_db:trustera.view_trustera_score_history_graph
 msgid "Trustera score"
 msgstr "Score Trustera"
 
 #. module: trustera
-#: model:ir.model,name:trustera.model_trustera_score_detail
-#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_detail_ids
-#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_detail_ids
-msgid "Trustera score detail"
-msgstr "Détail du score Trustera"
-
-#. module: trustera
-#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_has_score
-#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_has_score
-msgid "Trustera score given"
-msgstr "Score Trustera fourni"
-
-#. module: trustera
-#: model:ir.model,name:trustera.model_trustera_score_history
-msgid "Trustera score history"
-msgstr "Historique du score Trustera"
-
-#. module: trustera
+#: model:ir.model.fields,field_description:trustera.field_account_bank_statement_line__trustera_state
+#: model:ir.model.fields,field_description:trustera.field_account_move__trustera_state
 #: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_state
 #: model:ir.model.fields,field_description:trustera.field_res_users__trustera_state
 msgid "Trustera status"
@@ -911,69 +316,13 @@ msgid "Trustera subscription required"
 msgstr "Abonnement Trustera requis"
 
 #. module: trustera
-#. odoo-python
-#: code:addons/trustera/models/res_partner.py:0
-msgid "Trustera: legal status changed from %(old)s to %(new)s."
-msgstr "Trustera : le statut juridique est passé de %(old)s à %(new)s."
+#: model:ir.model.fields,field_description:trustera.field_res_partner__trustera_summary
+#: model:ir.model.fields,field_description:trustera.field_res_users__trustera_summary
+msgid "Trustera summary"
+msgstr "Fiche Trustera"
 
 #. module: trustera
-#: model:ir.actions.server,name:trustera.ir_cron_trustera_refresh_ir_actions_server
-msgid "Trustera: refresh the scores of the customers with open invoices"
-msgstr ""
-"Trustera : actualiser les scores des clients ayant des factures ouvertes"
+#: model_terms:ir.ui.view,arch_db:trustera.view_move_form_trustera
+msgid "Trustera:"
+msgstr "Trustera :"
 
-#. module: trustera
-#. odoo-python
-#: code:addons/trustera/models/res_partner.py:0
-msgid "Trustera: this company is under sanctions (%(lists)s)."
-msgstr "Trustera : cette entreprise fait l'objet de sanctions (%(lists)s)."
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__situation__turned_loss
-msgid "Turned to a loss"
-msgstr "Passage en perte"
-
-#. module: trustera
-#. odoo-javascript
-#: code:addons/trustera/static/src/trustera_gauge/trustera_gauge.xml:0
-msgid "Under sanctions"
-msgstr "Sous sanctions"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_company_status__unknown
-msgid "Unknown status"
-msgstr "Statut inconnu"
-
-#. module: trustera
-#. odoo-javascript
-#: code:addons/trustera/static/src/trustera_gauge/trustera_gauge.xml:0
-msgid "Unreliable"
-msgstr "Peu fiable"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_state__ok
-msgid "Up to date"
-msgstr "À jour"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_category__critical
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_detail__category__critical
-#: model:ir.model.fields.selection,name:trustera.selection__trustera_score_history__category__critical
-msgid "Very poor reliability"
-msgstr "Fiabilité très basse"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__res_config_settings__trustera_alert_threshold__critical
-msgid "Very poor reliability only"
-msgstr "Fiabilité très basse uniquement"
-
-#. module: trustera
-#: model:ir.model.fields.selection,name:trustera.selection__res_partner__trustera_category_status__reserved
-msgid "With reservations"
-msgstr "Avec réserves"
-
-#. module: trustera
-#. odoo-python
-#: code:addons/trustera/models/account_move.py:0
-msgid "checked on %s"
-msgstr "vérifié le %s"

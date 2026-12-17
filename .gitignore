@@ -5,3 +5,6 @@ node_modules/
 .idea/
 *.log
 .DS_Store
+
+# Local tools (store screenshots), kept off the public repository
+tools/

@@ -9,13 +9,13 @@
             <xpath expr="(//header/button[@name='action_post'])[2]" position="attributes">
                 <attribute name="name">action_trustera_post</attribute>
             </xpath>
-
             <xpath expr="//sheet" position="before">
-                <field name="trustera_show_banner" invisible="1"/>
-                <div class="d-flex align-items-start gap-2 o_trustera_banner" invisible="not trustera_show_banner">
-                    <field name="trustera_banner" class="flex-grow-1 mb-0" readonly="1" nolabel="1"/>
-                    <button name="action_trustera_check" type="object" string="Check with Trustera"
-                            class="btn btn-secondary btn-sm mt-2" icon="fa-refresh"/>
+                <div class="d-flex align-items-start gap-2" invisible="state != 'draft' or move_type not in ('out_invoice', 'in_invoice') or not partner_id">
+                    <field name="trustera_banner" class="flex-grow-1" invisible="not trustera_banner or trustera_state != 'ok'"/>
+                    <div class="alert alert-secondary flex-grow-1 mb-0" role="status" invisible="trustera_banner and trustera_state == 'ok'">
+                        Trustera: <field name="trustera_state" class="d-inline"/><span invisible="trustera_state">not checked yet</span>
+                    </div>
+                    <button name="action_trustera_check" type="object" string="Check with Trustera" class="btn btn-secondary btn-sm mt-2" icon="refresh"/>
                 </div>
             </xpath>
         </field>

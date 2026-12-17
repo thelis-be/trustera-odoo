@@ -35,8 +35,8 @@
             <div style="border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; height: 100%;">
                 <h4 style="color: #ca8a04; font-weight: 700;">Visible</h4>
                 <p style="color: #4b5563; margin-bottom: 0;">
-                    The score and its reliability gauge sit in the header of the contact form, and in a coloured banner on
-                    every draft customer invoice.
+                    The score and its reliability sit in a coloured banner in the header of the contact form and on every
+                    draft customer invoice.
                 </p>
             </div>
         </div>
@@ -53,13 +53,14 @@
 
     <h2 style="color: #13233f; font-weight: 700; margin-bottom: 16px;">The score on every contact</h2>
     <p style="color: #4b5563; font-size: 1.05rem;">
-        The Trustera score (0 to 100), its reliability category and the reliability gauge appear in the header of the customer and
-        supplier forms, with a link to the full company profile on Trustera and a button to check it again.
+        The Trustera score (0 to 100) and its reliability category appear in a coloured banner in the header of the customer
+        and supplier forms, with a link to the full company profile on Trustera. The Trustera tab shows the card of the
+        company: score, legal status, sanctions, score detail (Pro plan) and the latest points of its history.
         When the data is too thin to state a category, the score is still shown, as "Limited data" or
         "Insufficient data".
     </p>
     <div class="text-center" style="margin: 24px 0 40px;">
-        <img src="main_screenshot.png" alt="Score and reliability gauge on the contact form" class="img-fluid"
+        <img src="main_screenshot.png" alt="Trustera score on the contact form" class="img-fluid"
              style="border: 1px solid #e5e7eb; border-radius: 8px; box-shadow: 0 8px 24px rgba(19, 35, 63, 0.12);"/>
     </div>
 
@@ -67,7 +68,7 @@
     <p style="color: #4b5563; font-size: 1.05rem;">
         Trustera screens companies against the sanctions lists of the United Nations, the European Union, the US
         Treasury (OFAC) and the United Kingdom. A confirmed match shows a red banner on the contact, lists the
-        sanctions (authority, listed name, programme, date and source) in the Trustera tab and is noted in the chatter.
+        sanctions (authority, listed name, programme, date and source) in the Trustera tab.
     </p>
     <div class="text-center" style="margin: 24px 0 40px;">
         <img src="screenshot_sanctions.png" alt="A company under sanctions" class="img-fluid"
@@ -78,7 +79,7 @@
     <p style="color: #4b5563; font-size: 1.05rem;">
         Every draft customer invoice shows the score of the customer in a banner coloured by the reliability, from green to
         red, and a second red alert when the customer is under sanctions. The score is refreshed while the invoice is
-        being written when it is older than the validity you set.
+        being written when it is older than 24 hours.
     </p>
     <div class="text-center" style="margin: 24px 0 24px;">
         <img src="screenshot_invoice.png" alt="Trustera banners on a draft invoice" class="img-fluid"
@@ -96,23 +97,17 @@
 
     <h2 style="color: #13233f; font-weight: 700; margin-bottom: 16px;">Always up to date</h2>
     <ul style="color: #4b5563; font-size: 1.05rem;">
-        <li>Every hour, the customers with an open invoice whose check is out of date are refreshed.</li>
-        <li>The history of the score of each company is kept, as a curve and a list.</li>
-        <li>A change of reliability category is noted in the chatter of the contact.</li>
+        <li>A score older than 24 hours is refreshed as soon as it is used on an invoice.</li>
+        <li>To be warned when a customer gets into trouble, follow it in the Trustera watchlist: it sends alerts by e-mail.</li>
         <li>Contacts of a company share the score of their company.</li>
     </ul>
-    <div class="text-center" style="margin: 24px 0 40px;">
-        <img src="screenshot_history.png" alt="History of the Trustera score" class="img-fluid"
-             style="border: 1px solid #e5e7eb; border-radius: 8px; box-shadow: 0 8px 24px rgba(19, 35, 63, 0.12);"/>
-    </div>
 
     <h2 style="color: #13233f; font-weight: 700; margin-bottom: 16px;">Set up in two minutes</h2>
     <ol style="color: #4b5563; font-size: 1.05rem;">
         <li>Install the module.</li>
         <li>On Trustera, an administrator of your organization creates an API key in Organization &gt; API keys.</li>
-        <li>In Odoo, go to Invoicing / Accounting &gt; Configuration &gt; Settings &gt; Trustera, paste the key and
-            click "Test the connection".</li>
-        <li>Choose from which reliability level a confirmation is asked before invoicing, and how long a score stays valid.</li>
+        <li>In Odoo, go to Invoicing / Accounting &gt; Configuration &gt; Settings &gt; Trustera, and paste the key.</li>
+        <li>Choose from which reliability level a confirmation is asked before invoicing.</li>
     </ol>
     <div class="text-center" style="margin: 24px 0 40px;">
         <img src="screenshot_settings.png" alt="Trustera settings" class="img-fluid"
